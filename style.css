@@ -1,0 +1,110 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.main {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/main.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 500px;
+}
+
+.main h1 {
+    font-size: 40px;
+}
+
+.main p {
+    margin: 15px 0;
+}
+
+.main-btn {
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.about-main {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/about.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 500px;
+}
+
+.destination-main {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/destination.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 500px;
+}
+
+.packages-main {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/packages.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 500px;
+}
+
+.testimonials-main{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/testimonial.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 500px;
+}
+
+.contact-main{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('images/contact.jpg') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 500px;
+}
+
+.back-btn {
+    display: inline-block;
+    background: #444;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+#team-img {
+  height: 500px;
+  width: 100%;
+}
+
+.card img {
+  height: 200px;
+  width: 100%;
+}
+
+.test-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
